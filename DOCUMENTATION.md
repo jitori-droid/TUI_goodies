@@ -5,7 +5,8 @@ unlike us.
 
 ## First Try
 At first I tried to make the wallpaper changer in curses, but turns out it was actually designed for C and was actually hard!!
-So we (I) decided to switch to FastXUI, which is a library for making TUIs in C++ a bit slower than curses, but hopefully one
+So we (I) decided to switch to FTXUI, which is a library for making TUIs in C++ a bit slower than curses, but hopefully one
 level of abstraction above it.
-Also during the first try, I was the only contributor and was only able to do little work. We had a WhatsApp Group for discussion which started to look like me talking to myself. So I tried to communicate.. (I know this sounds very
+Also during the first try, I was the only contributor and was only able to do little work. We had a WhatsApp Group for
+discussion which started to look like me talking to myself. So I tried to communicate.. (I know this sounds very
 self-centric but this is how it went) T_T.
