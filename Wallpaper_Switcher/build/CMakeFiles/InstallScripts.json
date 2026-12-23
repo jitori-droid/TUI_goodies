@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jayant/Projects/TUI_goodies/Wallpaper_Switcher/build/cmake_install.cmake",
+		"/home/jayant/Projects/TUI_goodies/Wallpaper_Switcher/build/_deps/ftxui-build/cmake_install.cmake",
+		"/home/jayant/Projects/TUI_goodies/Wallpaper_Switcher/build/_deps/ftxui-build/examples/cmake_install.cmake",
+		"/home/jayant/Projects/TUI_goodies/Wallpaper_Switcher/build/_deps/ftxui-build/doc/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

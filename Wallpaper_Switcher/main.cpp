@@ -4,10 +4,10 @@
 int main() {
   using namespace ftxui;
 
-  Element title = text("FTXUI Dashboard") | bold | center;
-  Element left_panel = text("Left Panel") | border;
+  Element title = text("Wallpaper Switcher") | bold | center;
+  Element left_panel = text("WallpaperLists") | border;
   Element right_panel = vbox({
-                            text("Main Content Area") | flex,
+                            text("Wallpaper Preview") | flex,
                             separator(),
                             text("Status: Ready") | dim,
                         }) |
@@ -19,7 +19,7 @@ int main() {
       hbox({left_panel, right_panel}) | flex,
   });
 
-  auto screen = Screen::Create(Dimension::Full(), Dimension::Fit(document));
+  auto screen = Screen::Create(Dimension::Full(), Dimension::Full());
   Render(screen, document);
   screen.Print();
 

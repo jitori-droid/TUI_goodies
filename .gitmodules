@@ -1,0 +1,3 @@
+[submodule "Wallpaper_Switcher/build/_deps/ftxui-src"]
+	path = Wallpaper_Switcher/build/_deps/ftxui-src
+	url = https://github.com/ArthurSonzogni/FTXUI

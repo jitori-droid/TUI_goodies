@@ -1,0 +1,3 @@
+/home/jayant/Projects/TUI_goodies/Wallpaper_Switcher/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate.dir
+/home/jayant/Projects/TUI_goodies/Wallpaper_Switcher/build/_deps/ftxui-subbuild/CMakeFiles/edit_cache.dir
+/home/jayant/Projects/TUI_goodies/Wallpaper_Switcher/build/_deps/ftxui-subbuild/CMakeFiles/rebuild_cache.dir
