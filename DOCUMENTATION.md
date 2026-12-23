@@ -3,6 +3,11 @@ We are all engineering undergrads and in December, 2026 I (jitori-droid) thought
 the lack of a good TUI wallpaper changer. So I asked 5 of my friends to help me, out of which one denied 'cause he had a life,
 unlike us.
 
+## Rules/Principles
+- Every goodie should have its own directory.
+- each goodie should have its own build tool configuration, which should stay in its corresponding directory.
+- only header files, documentations, license and goodie directories should exist in the project root directory.
+
 ## First Try
 At first I tried to make the wallpaper changer in curses, but turns out it was actually designed for C and was actually hard!!
 So we (I) decided to switch to FTXUI, which is a library for making TUIs in C++ a bit slower than curses, but hopefully one
